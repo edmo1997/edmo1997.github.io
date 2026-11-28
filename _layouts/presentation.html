@@ -1,0 +1,16 @@
+---
+layout: default
+sans_bandeau: true
+---
+{% assign s = site.data.site %}  <main class="presentation-page">
+    <a class="logo-lien" href="/" aria-label="Retour à l’accueil">
+      <img class="presentation-logo" src="/images/logo-edouard-mora.png" alt="Logo {{ s.nom }}" width="1400" height="671">
+    </a>
+    <h1>{{ s.nom }}</h1>
+    <p class="presentation-sous-titre">
+{% for ligne in s.sous_titres %}      <span>{{ ligne }}</span>
+{% endfor %}    </p>
+    <div class="presentation-texte">
+{{ content }}
+    </div>
+  </main>

@@ -1,0 +1,33 @@
+{% assign s = site.data.site %}<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% if page.accueil_site %}{{ s.nom }} – {{ s.sous_titres[0] }}{% else %}{{ page.title }} – {{ s.nom }}{% endif %}</title>
+  <link rel="icon" type="image/png" href="/images/favicon.png?v=2">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="/style.css?v=14">
+</head>
+<body>
+{% if page.sans_bandeau %}{% else %}  <header class="identity-band">
+    <a href="/" class="identity-home" aria-label="Retour à l’accueil">
+      <img class="logo-mark" src="/images/logo-edouard-mora.png" alt="Logo {{ s.nom }}" width="1400" height="671">
+      <span class="identity-copy">
+        <strong>{{ s.nom }}</strong>
+{% for ligne in s.sous_titres %}        <span>{{ ligne }}</span>
+{% endfor %}      </span>
+    </a>
+    <nav class="identity-nav" aria-label="Navigation principale">
+      <a href="/presentation.html">Présentation</a>
+      <a href="/cv.html">CV</a>
+    </nav>
+  </header>
+{% endif %}{{ content }}
+  <footer class="site-footer">
+    <a href="mailto:{{ s.email }}">{{ s.email }}</a>
+    <a href="tel:{{ s.telephone | remove: '(0)' | remove: ' ' }}">{{ s.telephone }}</a>
+    <span>{{ s.adresse }}</span>
+  </footer>
+{% if page.collection == "projets" %}  <script src="/script.js?v=5" defer></script>
+{% endif %}</body>
+</html>

@@ -1,0 +1,22 @@
+---
+layout: default
+---
+  <main class="projet-detail">
+    <div class="projet-galerie" data-galerie>
+      <div class="galerie-scene">
+        <img class="galerie-principale" src="{{ page.images[0].image | relative_url }}" alt="{{ page.images[0].description | escape }}">
+      </div>
+      <p class="galerie-compteur" aria-live="polite">1 / {{ page.images | size }}</p>
+      <ul class="galerie-vignettes">
+{% for img in page.images %}        <li><button type="button" class="vignette" data-src="{{ img.image | relative_url }}" data-alt="{{ img.description | escape }}" aria-label="Voir l’image {{ forloop.index }} : {{ img.description | escape }}"{% if forloop.first %} aria-current="true"{% endif %}><img src="{% if img.vignette %}{{ img.vignette | relative_url }}{% else %}{{ img.image | relative_url }}{% endif %}" alt="" loading="lazy"></button></li>
+{% endfor %}      </ul>
+    </div>
+
+    <article class="projet-texte">
+      <h1>{{ page.title }}</h1>
+{% if page.sous_titre %}      <p class="projet-sous-titre">{{ page.sous_titre }}</p>
+{% endif %}      <div class="projet-corps">
+{{ content }}
+      </div>
+    </article>
+  </main>

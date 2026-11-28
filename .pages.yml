@@ -1,0 +1,113 @@
+# Configuration de Pages CMS (https://app.pagescms.org) pour le site d'Edouard Mora.
+media:
+  input: images
+  output: /images
+
+content:
+  - name: projets
+    label: Projets
+    type: collection
+    path: _projets
+    filename: "{primary}.md"
+    view:
+      primary: title
+      sort: ordre
+    fields:
+      - name: title
+        label: Titre du projet
+        type: string
+        required: true
+      - name: sous_titre
+        label: Sous-titre
+        type: string
+      - name: ordre
+        label: Position sur la page d'accueil
+        description: 1 = en haut de la page d'accueil, 2 = juste en dessous, etc.
+        type: number
+        required: true
+      - name: accueil
+        label: Image de la page d'accueil
+        type: object
+        fields:
+          - name: image
+            label: Image
+            type: image
+            required: true
+          - name: description
+            label: Description de l'image
+            description: Texte lu par les lecteurs d'écran et par Google.
+            type: string
+          - name: legende
+            label: Nom affiché au survol
+            type: string
+      - name: images
+        label: Images de la galerie
+        description: La première image est celle affichée à l'ouverture du projet. Glissez les images pour changer l'ordre.
+        type: object
+        list: true
+        fields:
+          - name: image
+            label: Image
+            type: image
+            required: true
+          - name: vignette
+            label: Vignette (facultatif)
+            description: Petite version de l'image pour la barre de vignettes. Si vide, l'image principale est utilisée.
+            type: image
+          - name: description
+            label: Description de l'image
+            type: string
+      - name: body
+        label: Texte du projet
+        type: rich-text
+        options:
+          format: markdown
+
+  - name: presentation
+    label: Présentation
+    type: file
+    path: presentation.md
+    fields:
+      - name: layout
+        type: string
+        hidden: true
+      - name: title
+        type: string
+        hidden: true
+      - name: permalink
+        type: string
+        hidden: true
+      - name: body
+        label: Texte de présentation
+        type: rich-text
+        options:
+          format: markdown
+
+  - name: site
+    label: Informations générales
+    type: file
+    path: _data/site.yml
+    fields:
+      - name: nom
+        label: Nom
+        type: string
+      - name: sous_titres
+        label: Lignes sous le nom
+        description: Affichées sous le nom dans la bannière et sur la page Présentation.
+        type: string
+        list: true
+      - name: email
+        label: E-mail
+        type: string
+      - name: telephone
+        label: Téléphone
+        type: string
+      - name: adresse
+        label: Adresse (pied de page)
+        type: string
+      - name: cv_image
+        label: Image du CV (page CV)
+        type: image
+      - name: cv_pdf
+        label: CV en PDF
+        type: file

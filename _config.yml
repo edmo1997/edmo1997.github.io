@@ -1,0 +1,19 @@
+# Configuration Jekyll du site d'Edouard Mora (construit automatiquement par GitHub Pages).
+# Les textes et images se modifient dans Pages CMS (https://app.pagescms.org).
+lang: fr
+markdown: kramdown
+
+collections:
+  projets:
+    output: true
+    permalink: /projets/:name.html
+
+defaults:
+  - scope:
+      path: ""
+      type: projets
+    values:
+      layout: projet
+
+exclude:
+  - README.md

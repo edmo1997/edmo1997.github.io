@@ -1,38 +1,9 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CV – Edouard Mora</title>
-  <link rel="icon" type="image/png" href="images/favicon.png?v=2">
-  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css?v=14">
-</head>
-<body>
-  <header class="identity-band">
-    <a href="index.html" class="identity-home" aria-label="Retour à l’accueil">
-      <img class="logo-mark" src="images/logo-edouard-mora.png" alt="Logo Edouard Mora" width="1400" height="671">
-      <span class="identity-copy">
-        <strong>Edouard Mora</strong>
-        <span>Étudiant en architecture</span>
-        <span>Consultant en développement durable</span>
-      </span>
-    </a>
-    <nav class="identity-nav" aria-label="Navigation principale">
-      <a href="presentation.html">Présentation</a>
-      <a href="cv.html">CV</a>
-    </nav>
-  </header>
-  <main class="cv-page">
-    <a href="cv-edouard-mora.pdf" target="_blank" rel="noopener" aria-label="Ouvrir le CV en PDF">
-      <img src="images/cv-edouard-mora.png" alt="CV d’Edouard Mora" width="1654" height="2339">
+---
+layout: default
+title: CV
+---
+{% assign s = site.data.site %}  <main class="cv-page">
+    <a href="{{ s.cv_pdf | relative_url }}" target="_blank" rel="noopener" aria-label="Ouvrir le CV en PDF">
+      <img src="{{ s.cv_image | relative_url }}" alt="CV d’{{ s.nom }}" width="1654" height="2339">
     </a>
   </main>
-
-  <footer class="site-footer">
-    <a href="mailto:edouard.mora@paris-malaquais.archi.fr">edouard.mora@paris-malaquais.archi.fr</a>
-    <a href="tel:+33615413134">+33 (0)6 15 41 31 34</a>
-    <span>ENSA Paris-Malaquais, Paris, France</span>
-  </footer>
-</body>
-</html>

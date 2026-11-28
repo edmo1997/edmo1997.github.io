@@ -1,51 +1,10 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Edouard Mora – Étudiant en architecture</title>
-  <link rel="icon" type="image/png" href="images/favicon.png?v=2">
-  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css?v=14">
-</head>
-<body>
-  <header class="identity-band">
-    <a href="index.html" class="identity-home" aria-label="Retour à l’accueil">
-      <img class="logo-mark" src="images/logo-edouard-mora.png" alt="Logo Edouard Mora" width="1400" height="671">
-      <span class="identity-copy">
-        <strong>Edouard Mora</strong>
-        <span>Étudiant en architecture</span>
-        <span>Consultant en développement durable</span>
-      </span>
+---
+layout: default
+accueil_site: true
+---
+{% assign projets = site.projets | sort: "ordre" %}  <main class="project-grid" aria-label="Sélection de projets">
+{% for p in projets %}    <a class="project-tile project-tile-{{ forloop.index }}" href="{{ p.url | relative_url }}" aria-label="Voir le projet {{ p.title | escape }}">
+      <img src="{{ p.accueil.image | relative_url }}" alt="{{ p.accueil.description | escape }}">
+      <span class="project-caption">{{ p.accueil.legende }}</span>
     </a>
-    <nav class="identity-nav" aria-label="Navigation principale">
-      <a href="presentation.html">Présentation</a>
-      <a href="cv.html">CV</a>
-    </nav>
-  </header>
-  <main class="project-grid" aria-label="Sélection de projets">
-    <a class="project-tile project-tile-1" href="projets/cabane-moucharabieh.html" aria-label="Voir le projet Cabane moucharabieh">
-      <img src="images/cabane-moucharabieh-axonometrie.jpg" alt="Axonométrie de la cabane moucharabieh sur pieux">
-      <span class="project-caption">Cabane moucharabieh</span>
-    </a>
-    <a class="project-tile project-tile-2" href="projets/atelier.html" aria-label="Voir le projet Atelier">
-      <img src="images/atelier-accueil.jpg" alt="Coupe de l’atelier d’artiste et de la salle d’exposition en porte-à-faux">
-      <span class="project-caption">Atelier</span>
-    </a>
-    <a class="project-tile project-tile-3" href="projets/observatoire.html" aria-label="Voir le projet Observatoire">
-      <img src="images/observatoire-accueil.jpg" alt="Profil de la berge avec les trois dispositifs de l’observatoire">
-      <span class="project-caption">Observatoire</span>
-    </a>
-    <a class="project-tile project-tile-4" href="projets/velodrome-jacques-anquetil.html" aria-label="Voir le projet Vélodrome Jacques Anquetil">
-      <img src="images/velodrome-accueil.jpg" alt="Plan de la piste du vélodrome Jacques Anquetil">
-      <span class="project-caption">Velodrome</span>
-    </a>
-  </main>
-
-  <footer class="site-footer">
-    <a href="mailto:edouard.mora@paris-malaquais.archi.fr">edouard.mora@paris-malaquais.archi.fr</a>
-    <a href="tel:+33615413134">+33 (0)6 15 41 31 34</a>
-    <span>ENSA Paris-Malaquais, Paris, France</span>
-  </footer>
-</body>
-</html>
+{% endfor %}  </main>
