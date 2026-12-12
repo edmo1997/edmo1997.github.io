@@ -30,13 +30,13 @@ images:
   description: Plan du nid
 - image: /images/observatoire-09-coupe-paysagere-observatoire.png
   vignette: /images/vignettes/observatoire-09.png
-  description: Coupe paysagère de l’observatoire
+  description: Coupe paysagère de l’abri
 - image: /images/observatoire-10-coupe-transversale-observatoire.png
   vignette: /images/vignettes/observatoire-10.png
-  description: Coupe transversale de l’observatoire
+  description: Coupe transversale de l’abri
 - image: /images/observatoire-11-plan-observatoire.png
   vignette: /images/vignettes/observatoire-11.png
-  description: Plan de l’observatoire
+  description: Plan de l’abri
 ---
 
 Le quai Henri Pourchasse, à Ivry-sur-Seine, agit aujourd’hui comme une frontière brutale entre la ville et le fleuve. Infrastructure historique de protection contre les crues, son sol imperméable et son abandon accentuent la rupture entre les riverains et la Seine. Les berges sont mises de côté et accueillent les externalités négatives de la ville.
