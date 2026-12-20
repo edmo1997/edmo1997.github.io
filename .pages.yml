@@ -77,9 +77,6 @@ content:
       - name: permalink
         type: string
         hidden: true
-      - name: sans_bandeau
-        type: boolean
-        hidden: true
       - name: body
         label: Texte de présentation
         type: rich-text

@@ -16,7 +16,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="/images/favicon.png?v=2">
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-  <link rel="stylesheet" href="/style.css?v=14">
+  <link rel="stylesheet" href="/style.css?v=15">
 </head>
 <body>
 {% if page.sans_bandeau %}{% else %}  <header class="identity-band">
@@ -28,8 +28,9 @@
 {% endfor %}      </span>
     </a>
     <nav class="identity-nav" aria-label="Navigation principale">
-      <a href="/presentation.html">Présentation</a>
-      <a href="/cv.html">CV</a>
+      <a href="/"{% if page.accueil_site %} aria-current="page"{% endif %}>Projets</a>
+      <a href="/presentation.html"{% if page.layout == "presentation" %} aria-current="page"{% endif %}>Présentation</a>
+      <a href="/cv.html"{% if page.url == "/cv.html" %} aria-current="page"{% endif %}>CV</a>
     </nav>
   </header>
 {% endif %}{{ content }}
