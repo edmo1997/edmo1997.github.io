@@ -36,7 +36,7 @@ images:
   description: Axonométrie éclatée des éléments constructifs de la cabane
 ---
 
-Ce projet interroge la possibilité d’une architecture sans programme, dans un volume de 5x5x5 mètres, avec pour objectif de créer un espace intime et lumineux.
+Ce projet interroge la possibilité d’une architecture sans programme, dans un volume de 5 × 5 × 5 mètres, avec pour objectif de créer un espace intime et lumineux.
 
 La structure repose sur des pieux métalliques, qui minimisent l’emprise au sol et permettent de soulever le bâti du terrain naturel. Sur cette assise légère s’élève une ossature bois, séparée du sol par un vide sanitaire d’un mètre. Ce principe de retrait structurel trouve son équivalent dans le traitement de la lumière : sur l’une des quatre façades, un moucharabieh en bois filtre la lumière en fins faisceaux, préservant l’intimité de l’espace là où une baie vitrée l’aurait exposé au regard extérieur.
 

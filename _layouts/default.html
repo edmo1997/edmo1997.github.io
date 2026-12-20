@@ -3,7 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{% if page.accueil_site %}{{ s.nom }} – {{ s.sous_titres[0] }}{% else %}{{ page.title }} – {{ s.nom }}{% endif %}</title>
+{% capture titre %}{% if page.accueil_site %}{{ s.nom }} – {{ s.sous_titres[0] }}{% else %}{{ page.title }} – {{ s.nom }}{% endif %}{% endcapture %}{% if page.collection == "projets" or page.layout == "presentation" %}{% assign desc = page.content | markdownify | strip_html | normalize_whitespace | truncate: 160 %}{% else %}{% assign desc = s.description %}{% endif %}{% if page.accueil.image %}{% assign image_partage = page.accueil.image %}{% else %}{% assign image_partage = s.image_partage %}{% endif %}  <title>{{ titre }}</title>
+  <meta name="description" content="{{ desc | escape_once }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="{{ s.nom }}">
+  <meta property="og:title" content="{{ titre | escape }}">
+  <meta property="og:description" content="{{ desc | escape_once }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ image_partage | absolute_url }}">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="/images/favicon.png?v=2">
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
   <link rel="stylesheet" href="/style.css?v=14">

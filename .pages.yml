@@ -108,6 +108,13 @@ content:
       - name: adresse
         label: Adresse (pied de page)
         type: string
+      - name: description
+        label: Description du site (Google et aperçus de partage)
+        description: Utilisée pour l'accueil, la page CV ; les projets utilisent le début de leur texte.
+        type: text
+      - name: image_partage
+        label: Image des aperçus de partage (accueil, CV)
+        type: image
       - name: cv_image
         label: Image du CV (page CV)
         type: image

@@ -1,6 +1,6 @@
 ---
 title: Observatoire
-sous_titre: Observer. Filtrer. Protéger
+sous_titre: Observer. Filtrer. Protéger.
 ordre: 3
 accueil:
   image: /images/observatoire-accueil.jpg
@@ -41,7 +41,7 @@ images:
 
 Le quai Henri Pourchasse, à Ivry-sur-Seine, agit aujourd’hui comme une frontière brutale entre la ville et le fleuve. Infrastructure historique de protection contre les crues, son sol imperméable et son abandon accentuent la rupture entre les riverains et la Seine. Les berges sont mises de côté et accueillent les externalités négatives de la ville.
 
-Le projet d’observatoire propose d’adoucir cette limite en repensant le quai comme un espace de transition, où la ville, l’eau, la faune et la flore se rencontrent à nouveau. La conception repose sur trois principes : observer, en offrant des points de vue multiples et cadrés sur la Seine ; filtrer, en atténuant les externalités négatives urbaines par une matérialité légère et perméable ; protéger, en préservant la faune et la flore locales grâce à une architecture non-intrusive et accueillante.
+Le projet d’observatoire propose d’adoucir cette limite en repensant le quai comme un espace de transition, où la ville, l’eau, la faune et la flore se rencontrent à nouveau. La conception repose sur trois principes : observer, en offrant des points de vue multiples et cadrés sur la Seine ; filtrer, en atténuant les externalités négatives urbaines par une matérialité légère et perméable ; protéger, en préservant la faune et la flore locales grâce à une architecture non intrusive et accueillante.
 
 Ces principes se matérialisent en trois dispositifs séquentiels le long de la berge. Le Ponton, au ras de l’eau, permet une observation rapprochée des canards et des cygnes, où filets et caillebotis laissent l’eau s’écouler librement. Le Nid, observatoire suspendu en porte-à-faux, donne un point de vue en hauteur permettant d’observer les oiseaux en plein vol. L’Abri, dissimulé dans la végétation, offre une expérience intime et immersive, au cœur de la flore.
 
