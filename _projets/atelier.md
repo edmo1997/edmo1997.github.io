@@ -4,29 +4,38 @@ sous_titre: Atelier d’artiste et salle d’exposition
 ordre: 2
 accueil:
   image: /images/atelier-accueil.jpg
-  description: Coupe de l’atelier d’artiste et de la salle d’exposition en porte-à-faux
+  description: Élévation de l’atelier d’artiste et de la salle d’exposition en porte-à-faux sur la pente
   legende: Atelier
 images:
-- image: /images/atelier-02-coupe-aa.png
-  vignette: /images/vignettes/atelier-02.png
-  description: 'Coupe AA : porte-à-faux, salle d’exposition et atelier sur la pente du terrain'
 - image: /images/atelier-01-plan.png
   vignette: /images/vignettes/atelier-01.png
   description: Plan de l’atelier d’artiste et de la salle d’exposition
-- image: /images/atelier-03-coupe-bb.png
+- image: /images/atelier-02-croquis.png
+  vignette: /images/vignettes/atelier-02.png
+  description: 'Croquis de recherche : porte-à-faux, organisation des espaces et implantation sur la pente'
+- image: /images/atelier-03-plan-toiture.png
   vignette: /images/vignettes/atelier-03.png
-  description: Coupe BB de l’atelier d’artiste et de la salle d’exposition
-- image: /images/atelier-04-detail-vitrage-plancher.png
+  description: Plan de toiture
+- image: /images/atelier-04-coupe-bb.png
   vignette: /images/vignettes/atelier-04.png
-  description: Détail du vitrage et du plancher
-- image: /images/atelier-05-detail-toiture.png
+  description: Coupe BB de l’atelier d’artiste et de la salle d’exposition
+- image: /images/atelier-05-coupe-aa.png
   vignette: /images/vignettes/atelier-05.png
-  description: Détail de la toiture
-- image: /images/atelier-06-axonometrie-detail-bardage.png
+  description: 'Coupe AA : porte-à-faux, salle d’exposition et atelier sur la pente du terrain'
+- image: /images/atelier-06-elevation-nord-est.png
   vignette: /images/vignettes/atelier-06.png
-  description: Axonométrie du détail de bardage
-- image: /images/atelier-07-axonometrie-eclatee.png
+  description: Élévation nord-est
+- image: /images/atelier-07-detail-vitrage-plancher.png
   vignette: /images/vignettes/atelier-07.png
+  description: Détail du vitrage et du plancher
+- image: /images/atelier-08-detail-toiture-zinc.png
+  vignette: /images/vignettes/atelier-08.png
+  description: Détail de la toiture en zinc
+- image: /images/atelier-09-axonometrie-bardage.png
+  vignette: /images/vignettes/atelier-09.png
+  description: Axonométrie du bardage
+- image: /images/atelier-10-axonometrie-eclatee-structure.png
+  vignette: /images/vignettes/atelier-10.png
   description: Axonométrie éclatée de la structure
 ---
 
