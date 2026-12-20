@@ -3,7 +3,7 @@ title: Atelier
 sous_titre: Atelier d’artiste et salle d’exposition
 ordre: 2
 accueil:
-  image: /images/atelier-accueil.jpg
+  image: /images/atelier-accueil-v2.jpg
   description: Élévation de l’atelier d’artiste et de la salle d’exposition en porte-à-faux sur la pente
   legende: Atelier
 images:
