@@ -7,6 +7,9 @@ accueil:
   description: Plan de la piste du vélodrome Jacques-Anquetil
   legende: Vélodrome
 images:
+- image: /images/velodrome-01-plan-situation.png
+  vignette: /images/vignettes/velodrome-01.png
+  description: Plan de situation du vélodrome dans le bois de Vincennes
 - image: /images/velodrome-02-plan-masse.png
   vignette: /images/vignettes/velodrome-02.png
   description: Plan masse du vélodrome et de ses abords

@@ -2,9 +2,9 @@
 layout: default
 accueil_site: true
 ---
-{% assign projets = site.projets | sort: "ordre" %}  <main class="project-grid" aria-label="Sélection de projets">
+{% assign v = site.time | date: "%s" %}{% assign projets = site.projets | sort: "ordre" %}  <main class="project-grid" aria-label="Sélection de projets">
 {% for p in projets %}    <a class="project-tile project-tile-{{ forloop.index }}" href="{{ p.url | relative_url }}" aria-label="Voir le projet {{ p.title | escape }}">
-      <img src="{{ p.accueil.image | relative_url }}" alt="{{ p.accueil.description | escape }}">
+      <img src="{{ p.accueil.image | relative_url }}?v={{ v }}" alt="{{ p.accueil.description | escape }}">
       <span class="project-caption">{{ p.accueil.legende }}</span>
     </a>
 {% endfor %}  </main>

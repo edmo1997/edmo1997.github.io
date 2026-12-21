@@ -2,8 +2,8 @@
 layout: default
 title: CV
 ---
-{% assign s = site.data.site %}  <main class="cv-page">
-    <a href="{{ s.cv_pdf | relative_url }}" target="_blank" rel="noopener" aria-label="Ouvrir le CV en PDF">
-      <img src="{{ s.cv_image | relative_url }}" alt="CV d’{{ s.nom }}" width="1654" height="2339">
+{% assign v = site.time | date: "%s" %}{% assign s = site.data.site %}  <main class="cv-page">
+    <a href="{{ s.cv_pdf | relative_url }}?v={{ v }}" target="_blank" rel="noopener" aria-label="Ouvrir le CV en PDF">
+      <img src="{{ s.cv_image | relative_url }}?v={{ v }}" alt="CV d’{{ s.nom }}" width="1654" height="2339">
     </a>
   </main>
